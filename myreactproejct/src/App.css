@@ -1,0 +1,26 @@
+
+
+
+.wrapper{
+  width: 100%;
+  background-color: blueviolet;
+  margin: 0px auto;
+  padding: 10px;
+  text-transform: capitalize;
+
+}
+
+.accordion{
+
+  position: relative;
+  font-family: sans-serif;
+}
+
+.faq{
+  display: flex;
+  background-color: red;
+  justify-content: space-between;
+  width: 500px;
+  padding-inline: 10px;
+  
+}
